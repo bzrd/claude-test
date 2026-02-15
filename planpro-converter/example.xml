@@ -37,14 +37,40 @@
               </Bezeichnung>
             </Signal>
 
-            <!-- Signalbegriff Hp0 fuer Signal 1 -->
-            <Signal_Signalbegriff>
+            <!-- Rahmen fuer Signal 1: verweist auf Hp0 und Hp1 -->
+            <Signal_Rahmen>
               <Identitaet>
-                <Wert>660e8400-e29b-41d4-a716-446655440001</Wert>
+                <Wert>770e8400-e29b-41d4-a716-446655440001</Wert>
               </Identitaet>
               <ID_Signal>
                 <Wert>550e8400-e29b-41d4-a716-446655440001</Wert>
               </ID_Signal>
+              <ID_Signalbegriff>
+                <Wert>660e8400-e29b-41d4-a716-446655440001</Wert>
+              </ID_Signalbegriff>
+              <ID_Signalbegriff>
+                <Wert>660e8400-e29b-41d4-a716-446655440002</Wert>
+              </ID_Signalbegriff>
+            </Signal_Rahmen>
+
+            <!-- Rahmen fuer Signal 2: verweist auf Ks1 -->
+            <Signal_Rahmen>
+              <Identitaet>
+                <Wert>770e8400-e29b-41d4-a716-446655440002</Wert>
+              </Identitaet>
+              <ID_Signal>
+                <Wert>550e8400-e29b-41d4-a716-446655440002</Wert>
+              </ID_Signal>
+              <ID_Signalbegriff>
+                <Wert>660e8400-e29b-41d4-a716-446655440003</Wert>
+              </ID_Signalbegriff>
+            </Signal_Rahmen>
+
+            <!-- Signalbegriff Hp0 -->
+            <Signal_Signalbegriff>
+              <Identitaet>
+                <Wert>660e8400-e29b-41d4-a716-446655440001</Wert>
+              </Identitaet>
               <Signalbegriff_ID>
                 <Symbol>
                   <Wert>Hp0</Wert>
@@ -52,14 +78,11 @@
               </Signalbegriff_ID>
             </Signal_Signalbegriff>
 
-            <!-- Signalbegriff Hp1 fuer Signal 1 -->
+            <!-- Signalbegriff Hp1 -->
             <Signal_Signalbegriff>
               <Identitaet>
                 <Wert>660e8400-e29b-41d4-a716-446655440002</Wert>
               </Identitaet>
-              <ID_Signal>
-                <Wert>550e8400-e29b-41d4-a716-446655440001</Wert>
-              </ID_Signal>
               <Signalbegriff_ID>
                 <Symbol>
                   <Wert>Hp1</Wert>
@@ -67,14 +90,11 @@
               </Signalbegriff_ID>
             </Signal_Signalbegriff>
 
-            <!-- Signalbegriff Ks1 fuer Signal 2 -->
+            <!-- Signalbegriff Ks1 -->
             <Signal_Signalbegriff>
               <Identitaet>
                 <Wert>660e8400-e29b-41d4-a716-446655440003</Wert>
               </Identitaet>
-              <ID_Signal>
-                <Wert>550e8400-e29b-41d4-a716-446655440002</Wert>
-              </ID_Signal>
               <Signalbegriff_ID>
                 <Symbol>
                   <Wert>Ks1</Wert>

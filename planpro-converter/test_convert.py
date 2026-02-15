@@ -1,27 +1,33 @@
 """Einfacher Test: Laedt example.xml und gibt die SQL-Inserts aus."""
 
-from xml_loader import lade_planpro
-from sql_transformer import flatten, to_sql
+from planpro.loader import lade_planpro
+from transform_signal import transform
 
 
 def main():
     with open("example.xml", "r", encoding="utf-8") as f:
         xml_text = f.read()
 
-    projekt = lade_planpro(xml_text)
+    modell = lade_planpro(xml_text)
 
-    print(f"Projekt: {projekt.projekt_id}")
-    print(f"Anzahl Signale: {len(projekt.signale)}")
-    for signal in projekt.signale:
-        print(f"  Signal: {signal.signal_id} ({signal.bezeichnung})")
-        print(f"    Signalbegriffe: {len(signal.signalbegriffe)}")
-        for sb in signal.signalbegriffe:
-            print(f"      {sb.signalbegriff_id} -> {sb.konzept}")
+    print(f"Projekt: {modell.projekt_id}")
+    print(f"Signale: {len(modell.signale)}")
+    for sid, signal in modell.signale.items():
+        print(f"  {sid}: {signal.bezeichnung}")
+
+    print(f"Signal_Rahmen: {len(modell.signal_rahmen)}")
+    for rid, rahmen in modell.signal_rahmen.items():
+        print(f"  {rid}")
+        print(f"    -> Signal: {rahmen.id_signal}")
+        print(f"    -> Begriffe: {rahmen.id_signalbegriffe}")
+
+    print(f"Signalbegriffe: {len(modell.signalbegriffe)}")
+    for bid, begriff in modell.signalbegriffe.items():
+        print(f"  {bid}: {begriff.konzept}")
 
     print()
     print("--- SQL-Inserts ---")
-    zeilen = flatten(projekt)
-    sql_text = to_sql(zeilen)
+    sql_text = transform(modell)
     print(sql_text)
 
 
