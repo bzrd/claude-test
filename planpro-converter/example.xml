@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PlanPro_Schnittstelle xmlns="http://www.plan-pro.org/modell/PlanPro/1.10.0.1">
+  <LST_Planung>
+    <Objektmanagement>
+      <Planung_Gruppe>
+        <Fuehrende_Oertlichkeit>
+          <Wert>Beispiel_Projekt_001</Wert>
+        </Fuehrende_Oertlichkeit>
+      </Planung_Gruppe>
+    </Objektmanagement>
+    <Fachdaten>
+      <Ausgabe_Fachdaten>
+        <LST_Zustand>
+          <Container>
+
+            <!-- Signal 1: Einfahr-Signal -->
+            <Signal>
+              <Identitaet>
+                <Wert>550e8400-e29b-41d4-a716-446655440001</Wert>
+              </Identitaet>
+              <Bezeichnung>
+                <Bezeichnung_Tabelle>
+                  <Wert>ESig_A</Wert>
+                </Bezeichnung_Tabelle>
+              </Bezeichnung>
+            </Signal>
+
+            <!-- Signal 2: Ausfahr-Signal -->
+            <Signal>
+              <Identitaet>
+                <Wert>550e8400-e29b-41d4-a716-446655440002</Wert>
+              </Identitaet>
+              <Bezeichnung>
+                <Bezeichnung_Tabelle>
+                  <Wert>ASig_B</Wert>
+                </Bezeichnung_Tabelle>
+              </Bezeichnung>
+            </Signal>
+
+            <!-- Signalbegriff Hp0 fuer Signal 1 -->
+            <Signal_Signalbegriff>
+              <Identitaet>
+                <Wert>660e8400-e29b-41d4-a716-446655440001</Wert>
+              </Identitaet>
+              <ID_Signal>
+                <Wert>550e8400-e29b-41d4-a716-446655440001</Wert>
+              </ID_Signal>
+              <Signalbegriff_ID>
+                <Symbol>
+                  <Wert>Hp0</Wert>
+                </Symbol>
+              </Signalbegriff_ID>
+            </Signal_Signalbegriff>
+
+            <!-- Signalbegriff Hp1 fuer Signal 1 -->
+            <Signal_Signalbegriff>
+              <Identitaet>
+                <Wert>660e8400-e29b-41d4-a716-446655440002</Wert>
+              </Identitaet>
+              <ID_Signal>
+                <Wert>550e8400-e29b-41d4-a716-446655440001</Wert>
+              </ID_Signal>
+              <Signalbegriff_ID>
+                <Symbol>
+                  <Wert>Hp1</Wert>
+                </Symbol>
+              </Signalbegriff_ID>
+            </Signal_Signalbegriff>
+
+            <!-- Signalbegriff Ks1 fuer Signal 2 -->
+            <Signal_Signalbegriff>
+              <Identitaet>
+                <Wert>660e8400-e29b-41d4-a716-446655440003</Wert>
+              </Identitaet>
+              <ID_Signal>
+                <Wert>550e8400-e29b-41d4-a716-446655440002</Wert>
+              </ID_Signal>
+              <Signalbegriff_ID>
+                <Symbol>
+                  <Wert>Ks1</Wert>
+                </Symbol>
+              </Signalbegriff_ID>
+            </Signal_Signalbegriff>
+
+          </Container>
+        </LST_Zustand>
+      </Ausgabe_Fachdaten>
+    </Fachdaten>
+  </LST_Planung>
+</PlanPro_Schnittstelle>
